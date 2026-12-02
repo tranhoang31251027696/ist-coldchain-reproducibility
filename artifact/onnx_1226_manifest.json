@@ -1,0 +1,38 @@
+{
+  "schema": "onnx-1226-replay/1",
+  "upstream": "https://github.com/onnx/sklearn-onnx/pull/1226",
+  "commits": {
+    "before": "e49fa02ed8afa460869ef9be9d03e27214d50278",
+    "after": "7caeebaedb4ff3ffc3407c8d6ddfd84f98660fff"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "1.26.4",
+    "sklearn": "1.9.1",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0"
+  },
+  "files": {
+    "replay_onnx_1226.py": {
+      "bytes": 4298,
+      "sha256": "2b9d515e9fddaeadb4337b870477342ed1b173f3f8f19fcc330fefc79f4cd051"
+    },
+    "measure_onnx_1226_precision.py": {
+      "bytes": 10252,
+      "sha256": "043095441780327e6b19da1ab02b5cb059519c6d86ad2e6e1f6c0b2899ec0d26"
+    },
+    "onnx_1226_original_results.json": {
+      "bytes": 1325,
+      "sha256": "da27702b4b2a370327376ea7787a9d5c2e261e1cec592f79ef6dae95894f65a6"
+    },
+    "onnx_1226_precision_results.json": {
+      "bytes": 86491,
+      "sha256": "55d89ec1074c68c068a7477dd645b316d3eb1d6e5da83c1ec5a782d0f87b7336"
+    },
+    "onnx_1226_boundary_diagnostics.jsonl": {
+      "bytes": 4884,
+      "sha256": "ecab2d74da818c45e5411d659e8ad5f266c9fe58c8426fb82489b15a0b07c537"
+    }
+  }
+}

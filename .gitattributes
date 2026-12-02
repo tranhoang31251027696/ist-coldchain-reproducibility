@@ -1,0 +1,2 @@
+# Preserve archived source bytes used by the replay manifests.
+artifact/** -text
